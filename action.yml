@@ -1,6 +1,9 @@
 name: Convox Create
 description: Create a Convox app
 author: Convox
+branding:
+  icon: plus-circle
+  color: blue
 inputs:
   rack:
     description: Convox Rack name
